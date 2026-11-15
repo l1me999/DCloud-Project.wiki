@@ -1,0 +1,1 @@
+Definition of Ready и чек-лист DoD из 10 пунктов
