@@ -1,5 +1,3 @@
-# Business Model Canvas: DCloud
-
 <table>
   <tr>
     <td rowspan="2" width="20%" valign="top">
