@@ -9,7 +9,7 @@
 - [Product Backlog](Product-Backlog)
 
 **Архитектура**
-- [Архитектура (C4, ERD, стек)](Architecture)
+- [Архитектура (C4, ERD)](Architecture)
 - [API-контракты](API-Contracts)
 - [Диаграммы последовательности](Sequence-Diagrams)
 
