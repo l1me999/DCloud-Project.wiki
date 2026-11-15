@@ -16,7 +16,7 @@
 **Процесс**
 - [DoR и DoD](DoR-and-DoD)
 - [Матрица рисков](Risk-Matrix)
-- [Отчёты по спринтам](Sprint-Reports)
+- [Спринты](Sprints)
 
 **Релиз**
 - [Release Notes](Release-Notes)
