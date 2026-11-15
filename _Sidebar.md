@@ -1,22 +1,22 @@
 ### 📦 DCloud
 
-[🏠 Главная](Home)
+[🏠 Главная](Главная)
 
 **Продукт**
 - [Vision](Vision)
-- [Business Model Canvas](Business-Model-Canvas)
+- [Business Model Canvas](Business Model Canvas)
 - [Persona](Persona)
-- [Product Backlog](Product-Backlog)
+- [Product Backlog](Product Backlog)
 
 **Архитектура**
-- [Архитектура (C4, ERD, стек)](Architecture)
-- [API-контракты](API-Contracts)
-- [Диаграммы последовательности](Sequence-Diagrams)
+- [Архитектура (C4, ERD, стек)](Архитектура)
+- [API-контракты](API-контракты)
+- [Диаграммы последовательности](Диаграммы последовательности)
 
 **Процесс**
-- [DoR и DoD](DoR-and-DoD)
-- [Матрица рисков](Risk-Matrix)
-- [Отчёты по спринтам](Sprint-Reports)
+- [DoR и DoD](DoR и DoD)
+- [Матрица рисков](Матрица рисков)
+- [Отчёты по спринтам](Отчёты по спринтам)
 
 **Релиз**
-- [Release Notes](Release-Notes)
+- [Release Notes](Release Notes)
