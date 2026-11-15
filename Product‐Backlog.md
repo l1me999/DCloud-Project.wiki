@@ -1,0 +1,1 @@
+20+ user stories с Acceptance Criteria, оценки, приоритеты
