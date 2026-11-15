@@ -1,6 +1,6 @@
-### 📦 DCloud
+### DCloud
 
-[🏠 Главная](Home)
+[Главная](Home)
 
 **Продукт**
 - [Vision](Vision)
